@@ -1,0 +1,2 @@
+"use strict";var spider=document.querySelector(".spider"),wall=document.querySelector(".wall");document.addEventListener("click",function(t){var e=wall.getBoundingClientRect(),i=spider.getBoundingClientRect(),n=i.width,c=i.height,l=t.clientX,a=t.clientY,d=l-e.left-n/2,r=a-e.top-c/2;d=Math.max(0,Math.min(d,e.width-n)),r=Math.max(0,Math.min(r,e.height-c)),spider.style.left="".concat(d,"px"),spider.style.top="".concat(r,"px")});
+//# sourceMappingURL=js_task-move-spider-DOM.2ec5f9ea.js.map
